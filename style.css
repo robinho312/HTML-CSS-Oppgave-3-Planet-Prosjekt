@@ -1,0 +1,228 @@
+.container {
+    font-family: sans-serif;
+    text-align: center;
+    color: rgba(197, 108, 73, 0.964);
+    font-size: 35px;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-color: rgb(0, 0, 0);
+    padding-top: 550px;
+    padding-left: 400px;
+    background-color: black;
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/960px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png");
+}
+
+.nav-div {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: xx-large;
+    background-color: #000000;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+nav ul {
+    list-style-type: none;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.1rem;
+    max-width: 900px;
+    width: min(100%, 600px);
+    padding-top: 18px;
+    padding-left: 555px;
+}
+nav ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 0.2rem 0.5rem;
+    display: inline-block;
+    font-size: xx-large;
+    background-color: rgba(211, 176, 133, 0.85);
+    border: 3px solid rgb(95, 40, 40);
+    border-radius: 54px;
+    box-shadow: 0 4px 10px rgba(17, 1, 1, 0.18);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+.htext {
+    padding-left: 300px;
+    padding-bottom: 150px;
+}
+
+.box0 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: black;
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text-box0 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: #d1b48f;
+    font-size: large;
+    padding-bottom: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.bilder-box0 {
+    display: flex;
+    justify-content: center;
+    height: 450px;
+}
+
+.interlude1 {
+    display: flex;
+    background-color: rgb(12, 10, 10);
+    color: rgb(211, 165, 104);
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    font-size: x-large;
+    padding-left: 200px;
+    padding-right: 200px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-bottom: 40px;
+}
+
+.text-box1 {
+    color: #0e0903;
+    font-size: large;
+    background-color: rgb(20, 16, 16);
+    padding-bottom: 300px;
+}
+
+.box2 {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    font-size: large;
+    color: #d1b48f;
+    padding-top: 15px;
+    border: #0e0903;
+    padding-bottom: 200px;
+}
+
+.text-box-2 {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    font-size: x-large;
+    padding-top: 30px;
+}
+
+.image-box-2 {
+    padding-top: 30px;
+}
+
+.interlude2 {
+    background-color: rgb(12, 10, 10);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: rgb(211, 165, 104);
+    text-align: center;
+    font-size: x-large;
+    padding-left: 200px;
+    padding-right: 200px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.section3 {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    font-size: large;
+    color: #d1b48f;
+    border: #0e0903;
+}
+
+.text-box-3 {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    color: #d1b48f;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    font-size: large;
+    text-align: center;
+    flex-direction: column;
+    padding-right: 200px;
+    padding-bottom: 180px;
+    padding-top: 150px;
+}
+
+.image-box-3 {
+    display: flex;
+    justify-content: center;
+    width: 1000px;
+    height: 700px;
+    padding-right: 200px;
+}
+
+.interlude3 {
+    background-color: rgb(12, 10, 10);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: rgb(211, 165, 104);
+    text-align: center;
+    font-size: x-large;
+    padding-left: 200px;
+    padding-right: 200px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.text-box-4 {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    color: #d1b48f;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    font-size: larger;
+    text-align: center;
+    flex-direction: column;
+    padding-right: 200px;
+    padding-left: 200px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    border-image-width: 300px;
+  
+}
+.image-text-box-4-1{
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    padding-left: 270px;
+    padding-bottom: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.under-image-text-scale {
+    font-size: x-large;
+    padding-bottom: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.End {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    background-color: #000000;
+    color: #d1b48f;
+}
+.maker {
+    justify-content: center;
+    display: flex;
+    background-color: #000000;
+    color: #d1b48f;
+}
